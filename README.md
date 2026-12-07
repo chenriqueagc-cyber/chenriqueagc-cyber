@@ -188,6 +188,7 @@ Proposta de solução tecnológica voltada à mobilidade estudantil.
 ![Pandas](https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas&logoColor=b18cff)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-111827?style=for-the-badge&logo=huggingface)
 ![LangChain](https://img.shields.io/badge/LangChain-111827?style=for-the-badge&logo=langchain)
+![Orange Data Mining](https://img.shields.io/badge/Orange_Data_Mining-111827?style=for-the-badge)
 
 ### LLM Ecosystem
 
@@ -266,11 +267,25 @@ status:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chenriqueagc-cyber&show_icons=true&hide_border=true&bg_color=0d1117&title_color=70aaff&text_color=c9d1d9&icon_color=ff426c&rank_icon=github" alt="GitHub statistics">
+### Overview
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chenriqueagc-cyber&layout=compact&hide_border=true&bg_color=0d1117&title_color=70aaff&text_color=c9d1d9" alt="Most used languages">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chenriqueagc-cyber&theme=github_dark" alt="GitHub Stats"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chenriqueagc-cyber&bg_color=0d1117&color=70aaff&line=9a65ff&point=ff426c&area=true&area_color=4389f5&hide_border=true" alt="GitHub contribution activity">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chenriqueagc-cyber&theme=github_dark&utcOffset=-3" alt="Productive Time"/>
+
+### Programming Languages
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chenriqueagc-cyber&theme=github_dark" alt="Repositories per Language"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chenriqueagc-cyber&theme=github_dark" alt="Most Commit Language"/>
+
+### Contribution Activity
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chenriqueagc-cyber&theme=github_dark" alt="Contribution Activity"/>
+
+### Contribution Streak
+
+<img width="70%" src="https://streak-stats.demolab.com?user=chenriqueagc-cyber&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
@@ -293,5 +308,7 @@ Open to collaborations, research projects and professional opportunities.
 **Transforming curiosity into knowledge, and knowledge into technology.**
 
 <sub>Artificial Intelligence • Engineering • Innovation</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:4338ca,100:70aaff&height=100&section=footer" width="100%" alt="Footer">
 
 </div>
