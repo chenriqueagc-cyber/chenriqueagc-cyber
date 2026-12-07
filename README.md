@@ -1,81 +1,178 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
-  <defs>
-    <linearGradient id="holo" x1="0%" y1="0%" x2="100%" y2="0%" spreadMethod="repeat">
-      <stop offset="0%" stop-color="#39b8ff"/>
-      <stop offset="35%" stop-color="#9a65ff"/>
-      <stop offset="65%" stop-color="#ff315d"/>
-      <stop offset="100%" stop-color="#39b8ff"/>
-      <animate attributeName="x1" values="0%;100%;0%" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="100%;200%;100%" dur="8s" repeatCount="indefinite"/>
-    </linearGradient>
+<div align="center">
 
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
+<img src="assets/hero.svg" width="100%" alt="Banner holográfico de Carlos Henrique, estudante de Inteligência Artificial">
 
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#70aaff" stroke-opacity="0.08"/>
-    </pattern>
+<br>
 
-    <clipPath id="card">
-      <rect x="0" y="0" width="1000" height="300" rx="18"/>
-    </clipPath>
-  </defs>
+<a href="https://www.linkedin.com/in/carlos-henrique-aguiar-caldas-782b23254/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0b0f19?style=for-the-badge&logo=linkedin&logoColor=48baff&labelColor=111827" alt="LinkedIn">
+</a>
+&nbsp;
+<a href="https://github.com/USERNAME_HERE">
+  <img src="https://img.shields.io/badge/GITHUB-Explore-0b0f19?style=for-the-badge&logo=github&logoColor=ff426c&labelColor=111827" alt="GitHub">
+</a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=USERNAME_HERE&color=70aaff&style=for-the-badge&label=VISITAS" alt="Visitas">
 
-  <g clip-path="url(#card)">
-    <rect width="1000" height="300" fill="#0d1117"/>
-    <rect width="1000" height="300" fill="url(#grid)"/>
+<br><br>
 
-    <circle cx="150" cy="60" r="150" fill="#4389f5">
-      <animate attributeName="opacity" values="0.10;0.25;0.10" dur="5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="880" cy="260" r="170" fill="#ff426c">
-      <animate attributeName="opacity" values="0.08;0.20;0.08" dur="6s" repeatCount="indefinite"/>
-    </circle>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=700&color=70AAFF&center=true&vCenter=true&width=700&lines=Explorando+LLMs+e+IA+local;Construindo+agentes+e+automa%C3%A7%C3%B5es;Linux%2C+redes+e+servidores;Transformando+curiosidade+em+projetos" alt="Texto animado de apresentação">
 
-    <rect x="-400" y="0" width="300" height="300" fill="url(#shine)" transform="skewX(-20)">
-      <animate attributeName="x" values="-400;1300" dur="5s" repeatCount="indefinite"/>
-    </rect>
+</div>
 
-    <rect x="0" y="0" width="1000" height="2" fill="#70aaff" opacity="0.6">
-      <animate attributeName="y" values="-2;302" dur="4s" repeatCount="indefinite"/>
-    </rect>
+<br>
 
-    <circle cx="420" cy="40" r="2" fill="#48baff">
-      <animate attributeName="cy" values="40;10;40" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="520" cy="250" r="2" fill="#b18cff">
-      <animate attributeName="cy" values="250;200;250" dur="5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="610" cy="90" r="1.5" fill="#ff426c">
-      <animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="360" cy="270" r="1.5" fill="#8cffc1">
-      <animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/>
-    </circle>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39b8ff,50:9a65ff,100:ff315d&height=120&section=header&reversal=false" width="100%" alt="Divisor">
 
-    <g transform="translate(800,150)">
-      <circle r="100" fill="none" stroke="url(#holo)" stroke-width="2" stroke-dasharray="22 12">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="78" fill="none" stroke="#70aaff" stroke-opacity="0.6" stroke-dasharray="4 8">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
-      </circle>
-      <polygon points="0,-55 48,-27 48,27 0,55 -48,27 -48,-27" fill="url(#holo)" fill-opacity="0.18" stroke="url(#holo)" stroke-width="2">
-        <animate attributeName="fill-opacity" values="0.10;0.30;0.10" dur="4s" repeatCount="indefinite"/>
-      </polygon>
-      <text x="0" y="10" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-size="30" font-weight="700" fill="#c9d1d9">AI</text>
-    </g>
+---
 
-    <text x="60" y="95" font-family="Fira Code, Consolas, monospace" font-size="16" fill="#70aaff">&gt; whoami
-      <animate attributeName="fill-opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/>
-    </text>
-    <text x="60" y="155" font-family="Fira Code, Consolas, monospace" font-size="46" font-weight="700" fill="url(#holo)">Carlos Henrique</text>
-    <text x="60" y="196" font-family="Fira Code, Consolas, monospace" font-size="20" fill="#c9d1d9">Estudante de Inteligência Artificial</text>
-    <text x="60" y="232" font-family="Fira Code, Consolas, monospace" font-size="15" fill="#8b949e">UFDPar · IFMA · LLMs · Linux · Infraestrutura</text>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:0d1117&height=50&text=01%20·%20SOBRE%20MIM&fontSize=22&fontColor=70aaff&fontAlign=50&stroke=70aaff&strokeWidth=1&width=600" alt="Sobre mim">
+</div>
 
-    <rect x="1" y="1" width="998" height="298" rx="18" fill="none" stroke="url(#holo)" stroke-width="2" stroke-opacity="0.9"/>
-  </g>
-</svg>
+<br>
+
+Sou estudante de **Bacharelado em Inteligência Artificial na Universidade Federal do Delta do Parnaíba (UFDPar)** e tenho formação técnica em Informática pelo **Instituto Federal do Maranhão (IFMA)**.
+
+Tenho interesse em Inteligência Artificial, desenvolvimento de software, modelos de linguagem e infraestrutura de sistemas. Gosto de experimentar tecnologias e construir projetos práticos para entender como elas podem resolver problemas reais.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      🤖 <b>Estudando</b> aplicações de IA, LLMs e automação.<br><br>
+      🐧 <b>Explorando</b> Linux, redes de computadores e servidores.
+    </td>
+    <td width="50%" valign="top">
+      🔬 <b>Investigando</b> execução local de modelos de linguagem em hardware limitado.<br><br>
+      🎯 <b>Buscando</b> oportunidades para aprender, colaborar e crescer em IA e Tecnologia.
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:0d1117&height=50&text=02%20·%20STACK&fontSize=22&fontColor=ff426c&fontAlign=50&stroke=ff426c&strokeWidth=1&width=600" alt="Stack">
+</div>
+
+<br>
+
+<div align="center">
+
+**Linguagens**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,bash&theme=dark&perline=8" alt="Linguagens">
+
+**Sistemas & ferramentas**
+
+<img src="https://skillicons.dev/icons?i=linux,git,docker,github,vscode&theme=dark&perline=8" alt="Sistemas e ferramentas">
+
+**Inteligência Artificial**
+
+<img src="https://img.shields.io/badge/Machine_Learning-111827?style=for-the-badge&logoColor=48baff" alt="Machine Learning">
+<img src="https://img.shields.io/badge/LLMs-111827?style=for-the-badge&logoColor=b18cff" alt="LLMs">
+<img src="https://img.shields.io/badge/Fine--tuning-111827?style=for-the-badge&logoColor=ff426c" alt="Fine-tuning">
+<img src="https://img.shields.io/badge/AI_Automation-111827?style=for-the-badge&logoColor=48baff" alt="Automação com IA">
+<img src="https://img.shields.io/badge/Chatbots-111827?style=for-the-badge&logoColor=ff426c" alt="Chatbots">
+
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:0d1117&height=50&text=03%20·%20EXPLORANDO&fontSize=22&fontColor=b18cff&fontAlign=50&stroke=9a65ff&strokeWidth=1&width=600" alt="Exploração">
+</div>
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔹 IA local & LLMs</h3>
+      Experimentos com execução local de modelos de linguagem e <b>llama.cpp</b> em ambientes com recursos limitados.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔹 Agentes & automação</h3>
+      Assistentes de IA, integração de ferramentas e automação de tarefas do dia a dia.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔹 Linux & sistemas embarcados</h3>
+      Distribuições Linux, TV Boxes e hardware acessível como laboratório de aprendizado.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔹 Desenvolvimento de software</h3>
+      Exercícios e aplicações para evoluir na programação e na resolução de problemas.
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:0d1117&height=50&text=04%20·%20FORMAÇÃO&fontSize=22&fontColor=48baff&fontAlign=50&stroke=4389f5&strokeWidth=1&width=600" alt="Formação">
+</div>
+
+<br>
+
+- 🎓 **Bacharelado em Inteligência Artificial** — Universidade Federal do Delta do Parnaíba (UFDPar)
+  <br>&nbsp;&nbsp;&nbsp;&nbsp;<sub>Início: 13 de agosto de 2026</sub>
+- 🛠️ **Técnico em Informática** — Instituto Federal do Maranhão (IFMA)
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:0d1117&height=50&text=05%20·%20STATUS&fontSize=22&fontColor=70aaff&fontAlign=50&stroke=70aaff&strokeWidth=1&width=600" alt="Status">
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=8CFFC1&center=true&vCenter=true&width=600&lines=%3E+foco+atual%3A+rodar+LLMs+localmente;%3E+estudo%3A+Linux%2C+redes+e+servidores;%3E+status%3A+aberto+a+colaborações" alt="Foco atual">
+
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:0d1117&height=50&text=06%20·%20ESTATÍSTICAS&fontSize=22&fontColor=70aaff&fontAlign=50&stroke=70aaff&strokeWidth=1&width=600" alt="Estatísticas">
+</div>
+
+<br>
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME_HERE&show_icons=true&hide_border=true&bg_color=0d1117&title_color=70aaff&text_color=c9d1d9&icon_color=ff426c&rank_icon=github" alt="Estatísticas do GitHub">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_HERE&layout=compact&hide_border=true&bg_color=0d1117&title_color=70aaff&text_color=c9d1d9" alt="Linguagens mais usadas">
+  <br><br>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME_HERE&bg_color=0d1117&color=70aaff&line=9a65ff&point=ff426c&area=true&area_color=4389f5&hide_border=true" alt="Atividade no GitHub">
+  <br><br>
+  <img src="https://streak-stats.demolab.com?user=USERNAME_HERE&hide_border=true&background=0D1117&ring=70AAFF&fire=FF426C&currStreakLabel=70AAFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Sequência de contribuições">
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:0d1117&height=50&text=07%20·%20CONECTE-SE&fontSize=22&fontColor=b18cff&fontAlign=50&stroke=9a65ff&strokeWidth=1&width=600" alt="Conecte-se">
+</div>
+
+<br>
+
+<div align="center">
+
+Estou aberto a trocar conhecimentos, colaborar em projetos e conhecer novas oportunidades na área de Tecnologia.
+
+<br>
+
+<a href="https://www.linkedin.com/in/carlos-henrique-aguiar-caldas-782b23254/">
+  <img src="https://img.shields.io/badge/LinkedIn-Carlos_Henrique-0d1117?style=for-the-badge&logo=linkedin&logoColor=48baff" alt="LinkedIn">
+</a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff315d,50:9a65ff,100:39b8ff&height=140&section=footer&animated=true" width="100%" alt="Rodapé">
+
+<sub>Transformando curiosidade em conhecimento — e conhecimento em projetos.</sub>
+
+</div>
