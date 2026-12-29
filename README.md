@@ -312,3 +312,6 @@ Open to collaborations, research projects and professional opportunities.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:4338ca,100:70aaff&height=100&section=footer" width="100%" alt="Footer">
 
 </div>
+<p align="center">
+  <img src="./assets/liquid-drag.svg" width="100%" />
+</p>
